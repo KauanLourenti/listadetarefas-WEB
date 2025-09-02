@@ -23,9 +23,7 @@ A solução é dividida em três repositórios independentes, cada um com sua re
 
 - **Frontend:** Interface web construída em Angular para interação com o usuário.  
 - **Backend:** API REST desenvolvida com Spring Boot que gerencia a lógica e o armazenamento dos dados.  
-  - Repositório Backend: [https://github.com/ZagoGiovanni/Projeto-Java-Spring-API](https://github.com/ZagoGiovanni/Projeto-Java-Spring-API)  
-- **Desktop:** Aplicativo desktop para gerenciamento de tarefas.  
-  - Repositório Desktop: [https://github.com/ZagoGiovanni/Projeto-Java-Spring-Desktop](https://github.com/ZagoGiovanni/Projeto-Java-Spring-Desktop)  
+  - Repositório Backend: [https://github.com/KauanLourenti/listadetarefas-API.git]
 
 ## 🛠️ Tecnologias Utilizadas
 
@@ -51,7 +49,7 @@ Antes de iniciar, tenha certeza de que os seguintes softwares estão instalados:
 
 1. Clone este repositório:  
     ```bash  
-    git clone https://github.com/ZagoGiovanni/Projeto-Java-Spring-Web.git  
+    git clone https://github.com/KauanLourenti/listadetarefas-WEB.git
     ```  
 
 2. Entre na pasta do projeto:  
@@ -72,4 +70,4 @@ Antes de iniciar, tenha certeza de que os seguintes softwares estão instalados:
 
 **Kauan de padua lourenti**  
 
-- GitHub: [https://github.com/ZagoGiovanni](https://github.com/KauanLourenti)  
+- GitHub: [https://github.com/KauanLourenti](https://github.com/KauanLourenti)  
